@@ -1,65 +1,32 @@
-struct Mat {
-  int n, m;
-  vector<vector<int>> a;
-  Mat() { }
-  Mat(int _n, int _m) {n = _n; m = _m; a.assign(n, vector<int>(m, 0)); }
-  Mat(vector< vector<int> > v) { n = v.size(); m = n ? v[0].size() : 0; a = v; }
-  inline void make_unit() {
-    assert(n == m);
-    for (int i = 0; i < n; i++)  {
-      for (int j = 0; j < n; j++) a[i][j] = i == j;
-    }
-  }
-  inline Mat operator + (const Mat &b) {
-    assert(n == b.n && m == b.m);
-    Mat ans = Mat(n, m);
-    for(int i = 0; i < n; i++) {
-      for(int j = 0; j < m; j++) {
-        ans.a[i][j] = (a[i][j] + b.a[i][j]) % mod;
+using Matrix = array<array<ll, N>, N>;
+Matrix matrix_mul(Matrix &A, Matrix &B, int M_sz) {
+  Matrix res = {};
+  for (int i = 0; i < M_sz; i++) {
+    for (int j = 0; j < M_sz; j++) {
+      for (int k = 0; k < M_sz; k++) {
+        res[i][j] = (res[i][j] + ((A[i][k] * B[k][j]) % M)) % M;
       }
     }
-    return ans;
-  } 
-  inline Mat operator - (const Mat &b) {
-    assert(n == b.n && m == b.m);
-    Mat ans = Mat(n, m);
-    for(int i = 0; i < n; i++) {
-      for(int j = 0; j < m; j++) {
-        ans.a[i][j] = (a[i][j] - b.a[i][j] + mod) % mod;
-      }
-    }
-    return ans;
   }
-  inline Mat operator * (const Mat &b) {
-    assert(m == b.n);
-    Mat ans = Mat(n, b.m);
-    for(int i = 0; i < n; i++) {
-      for(int j = 0; j < b.m; j++) {
-        for(int k = 0; k < m; k++) {
-          ans.a[i][j] = (ans.a[i][j] + 1LL * a[i][k] * b.a[k][j] % mod) % mod;
-        }
-      }
-    }
-    return ans;
-  }
-  inline Mat pow(long long k) {
-    assert(n == m);
-    Mat ans(n, n), t = a; ans.make_unit();
-    while (k) {
-      if (k & 1) ans = ans * t;
-      t = t * t;
-      k >>= 1;
-    }
-    return ans;
-  }
-  inline Mat& operator += (const Mat& b) { return *this = (*this) + b; }
-  inline Mat& operator -= (const Mat& b) { return *this = (*this) - b; }
-  inline Mat& operator *= (const Mat& b) { return *this = (*this) * b; }
-  inline bool operator == (const Mat& b) { return a == b.a; }
-  inline bool operator != (const Mat& b) { return a != b.a; }
-};
-int32_t main() {
-  int n; long long k; cin >> n >> k;
-  Mat a(n, n); // then assign value
-  Mat ans = a.pow(k);
+  return res;
 }
+Matrix matrix_pow(Matrix mat, int n, int M_sz) {
+  Matrix res = {};
+  for (int i = 0; i < M_sz; i++) {res[i][i] = 1;}
+  while (n) {
+    if (n & 1) {res = matrix_mul(res, mat, M_sz);}
+    if (n > 0) {mat = matrix_mul(mat, mat, M_sz);}
+    n >>= 1;
+  }
+  return res;
+}
+//-----------in main-----------------
+Matrix Seq = {{}};
+Matrix Pat = {{}}; //need only [N][0] size
+////build Seq
+//for(int i=0; i<(d-1); i++){Seq[i+1][i]=1;}
+//for(int i=0; i<d; i++){Seq[0][i]=a[i]%M;}
+//for(int i=0; i<d; i++){Pat[d-i-1][0]=f[i]%M;}
+Seq = matrix_pow(Seq, n - 1, sz);
+Matrix res = matrix_mul(Seq, Pat, sz);
+cout << res[0][0] << endl;

@@ -337,6 +337,10 @@ INPUT ./code/03-Number Theory/15-Formula and Properties.cpp
 INPUT ./_minted/7C40588A50234BE4CFD235CEA1F0B9AB.highlight.minted
 INPUT ./_minted/7C40588A50234BE4CFD235CEA1F0B9AB.highlight.minted
 INPUT _minted/7C40588A50234BE4CFD235CEA1F0B9AB.highlight.minted
+INPUT ./code/03-Number Theory/17-Mobius Formulas.cpp
+INPUT ./_minted/84E37561D9A6B676F965E43254D5D02E.highlight.minted
+INPUT ./_minted/84E37561D9A6B676F965E43254D5D02E.highlight.minted
+INPUT _minted/84E37561D9A6B676F965E43254D5D02E.highlight.minted
 INPUT ./code/04-Combinatorics and Probability/01-Combinations.cpp
 INPUT ./_minted/9F45B43DE5A9C0B4C32383FCB9E289B1.highlight.minted
 INPUT ./_minted/9F45B43DE5A9C0B4C32383FCB9E289B1.highlight.minted
@@ -657,9 +661,9 @@ INPUT ./_minted/1CA3837CF0445177C5C0D10C8BBF7C51.highlight.minted
 INPUT ./_minted/1CA3837CF0445177C5C0D10C8BBF7C51.highlight.minted
 INPUT _minted/1CA3837CF0445177C5C0D10C8BBF7C51.highlight.minted
 INPUT ./code/11-Misc./07-Matrix Expo.cpp
-INPUT ./_minted/3CD0DE34B5820A8EECDBF06C21F56A55.highlight.minted
-INPUT ./_minted/3CD0DE34B5820A8EECDBF06C21F56A55.highlight.minted
-INPUT _minted/3CD0DE34B5820A8EECDBF06C21F56A55.highlight.minted
+INPUT ./_minted/A3469E23D8D460A0B013C30B07DAA6C5.highlight.minted
+INPUT ./_minted/A3469E23D8D460A0B013C30B07DAA6C5.highlight.minted
+INPUT _minted/A3469E23D8D460A0B013C30B07DAA6C5.highlight.minted
 INPUT ./code/11-Misc./08-2D Prefix Sum.cpp
 INPUT ./_minted/B24730CB8266BE0415B68D7DC82D5008.highlight.minted
 INPUT ./_minted/B24730CB8266BE0415B68D7DC82D5008.highlight.minted
@@ -823,7 +827,6 @@ INPUT ./Geometry/Picture20.png
 INPUT ./Geometry/Picture20.png
 INPUT ./Geometry/Picture20.png
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmbx5.tfm
-INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmtt8.tfm
 INPUT ./images/shape-image-2.png
 INPUT ./images/shape-image-2.png
 INPUT ./images/shape-image-2.png
@@ -837,6 +840,7 @@ INPUT ./images/shape-image-3.png
 INPUT ./_minted/A63DD8238E5B6E1AE5CCE1E11EAFAE81.highlight.minted
 INPUT ./_minted/A63DD8238E5B6E1AE5CCE1E11EAFAE81.highlight.minted
 INPUT _minted/A63DD8238E5B6E1AE5CCE1E11EAFAE81.highlight.minted
+INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmtt8.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmitt10.tfm
 INPUT ./_minted/B66EDFBA533C6EAD321618988096928B.highlight.minted
 INPUT ./_minted/B66EDFBA533C6EAD321618988096928B.highlight.minted
@@ -845,6 +849,9 @@ INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmbx6.tfm
 INPUT ./_minted/021279C02EBEA9279CDE9912E3231BC2.highlight.minted
 INPUT ./_minted/021279C02EBEA9279CDE9912E3231BC2.highlight.minted
 INPUT _minted/021279C02EBEA9279CDE9912E3231BC2.highlight.minted
+INPUT ./_minted/571DD94636F7C646AC65EED899547601.highlight.minted
+INPUT ./_minted/571DD94636F7C646AC65EED899547601.highlight.minted
+INPUT _minted/571DD94636F7C646AC65EED899547601.highlight.minted
 INPUT notebook.aux
 INPUT ./notebook.out
 INPUT ./notebook.out
