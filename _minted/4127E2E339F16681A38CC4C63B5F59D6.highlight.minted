@@ -24,11 +24,4 @@
 \PYG{c+c1}{//\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}in main\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}}
 \PYG{n}{Matrix}\PYG{+w}{ }\PYG{n}{Seq}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{\PYGZob{}}\PYG{p}{\PYGZob{}}\PYG{p}{\PYGZcb{}}\PYG{p}{\PYGZcb{}}\PYG{p}{;}
 \PYG{n}{Matrix}\PYG{+w}{ }\PYG{n}{Pat}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{\PYGZob{}}\PYG{p}{\PYGZob{}}\PYG{p}{\PYGZcb{}}\PYG{p}{\PYGZcb{}}\PYG{p}{;}\PYG{+w}{ }\PYG{c+c1}{//need only [N][0] size}
-\PYG{c+c1}{////build Seq}
-\PYG{c+c1}{//for(int i=0; i\PYGZlt{}(d\PYGZhy{}1); i++)\PYGZob{}Seq[i+1][i]=1;\PYGZcb{}}
-\PYG{c+c1}{//for(int i=0; i\PYGZlt{}d; i++)\PYGZob{}Seq[0][i]=a[i]\PYGZpc{}M;\PYGZcb{}}
-\PYG{c+c1}{//for(int i=0; i\PYGZlt{}d; i++)\PYGZob{}Pat[d\PYGZhy{}i\PYGZhy{}1][0]=f[i]\PYGZpc{}M;\PYGZcb{}}
-\PYG{n}{Seq}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{matrix\PYGZus{}pow}\PYG{p}{(}\PYG{n}{Seq}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{n}\PYG{+w}{ }\PYG{o}{\PYGZhy{}}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{sz}\PYG{p}{)}\PYG{p}{;}
-\PYG{n}{Matrix}\PYG{+w}{ }\PYG{n}{res}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{matrix\PYGZus{}mul}\PYG{p}{(}\PYG{n}{Seq}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Pat}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{sz}\PYG{p}{)}\PYG{p}{;}
-\PYG{n}{cout}\PYG{+w}{ }\PYG{o}{\PYGZlt{}}\PYG{o}{\PYGZlt{}}\PYG{+w}{ }\PYG{n}{res}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{+w}{ }\PYG{o}{\PYGZlt{}}\PYG{o}{\PYGZlt{}}\PYG{+w}{ }\PYG{n}{endl}\PYG{p}{;}
 \end{MintedVerbatim}

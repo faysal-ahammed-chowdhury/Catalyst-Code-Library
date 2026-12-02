@@ -21,7 +21,7 @@ void upd_sz(pnode t) {
     t->size = sz(t->l) + 1 + sz(t->r);
   }
 }
-////////////////////based on index
+///////based on index
 void reverse_check(pnode t) {
   if (t == nullptr) {return;}
   if (t->inv == 1) {
@@ -31,12 +31,10 @@ void reverse_check(pnode t) {
     t->inv = 0;
   }
 }
-
 void fix_node_info(pnode& t, pnode l, pnode r) {
   if (!l || !r)return; // void(t = l?l:r);
   t->sum = l->sum + r->sum;
 }
-
 void update_node_info(pnode t) {
   if (!t) {return;}
   //reverse_check(t);
@@ -44,7 +42,6 @@ void update_node_info(pnode t) {
   fix_node_info(t, t->l, t);
   fix_node_info(t, t, t->r);
 }
-
 void split(pnode t, pnode &l, pnode &r, int pos, int add = 0) {
   if (!t) {l = r = nullptr; return;}
   //reverse_check(t);
@@ -52,11 +49,9 @@ void split(pnode t, pnode &l, pnode &r, int pos, int add = 0) {
   if (curr_pos <= pos) {
     split(t->r, t->r, r, pos, curr_pos + 1); l = t;
   }
-  else {
-    split(t->l, l, t->l, pos, add); r = t;
-  }
+  else split(t->l, l, t->l, pos, add); r = t;
   upd_sz(t);
-  update_node_info(t);
+  //update_node_info(t);
 }
 void merge(pnode &t, pnode l, pnode r) {
   //reverse_check(t);
@@ -74,9 +69,9 @@ void merge(pnode &t, pnode l, pnode r) {
   upd_sz(t);
   //update_node_info(t);
 }
-////////////////////////////based on value
-void split(pnode t, pnode &l, pnode &r, int key) {
-  if (!t) {l = r = nullptr;}
+////////based on value
+void split(pnode t, pnode &l, pnode &r, int key) { // l->(<=key)   r->(>key)
+  if (!t) {l = r = nullptr; return;}
   else if (t->val <= key) {
     split(t->r, t->r, r, key);
     l = t;
@@ -100,12 +95,19 @@ void merge_treap(pnode &t, pnode l, pnode r) {
   t = l;
   upd_sz(t);
 }
-void erase(pnode &t, pnode &erase_part, int L, int R) {
+void free_tree(pnode &t) {
+  if (!t) return;
+  free_tree(t->l);
+  free_tree(t->r);
+  delete t;
+  t = nullptr;
+}
+void erase(pnode &t, int L, int R) {
   pnode l, r, mid, mr;
   split(t, l, r, L - 1);
-  split(r, mid, mr, R);
+  split(r, mid, mr, R);   // Note: use (R - L + 1) here if splitting by index/size
   merge(t, l, mr);
-  erase_part = mid;
+  free_tree(mid);         // Frees all nodes in the removed range
   upd_sz(t);
 }
 void erase(pnode &t, int value) {
@@ -123,11 +125,11 @@ void erase(pnode &t, int value) {
   }
   upd_sz(t);
 }
-void output(pnode t) {
+void print_treap(pnode t) {
   if (t == nullptr) {return;}
-  output(t->l);
+  print_treap(t->l);
   cout << t->val << " ";
-  output(t->r);
+  print_treap(t->r);
 }
 //main function
 /*

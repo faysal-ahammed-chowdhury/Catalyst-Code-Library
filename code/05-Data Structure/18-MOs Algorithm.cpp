@@ -7,28 +7,7 @@ struct query {
   }
 } Q[N];
 int cnt[N], a[N];
-long long sum;
-inline void add_left(int i) {
-  int x = a[i];
-  sum += 1LL * (cnt[x] + cnt[x] + 1) * x;
-  ++cnt[x];
-}
-inline void add_right(int i) {
-  int x = a[i];
-  sum += 1LL * (cnt[x] + cnt[x] + 1) * x;
-  ++cnt[x];
-}
-inline void rem_left(int i) {
-  int x = a[i];
-  sum -= 1LL * (cnt[x] + cnt[x] - 1) * x;
-  --cnt[x];
-}
-inline void rem_right(int i) {
-  int x = a[i];
-  sum -= 1LL * (cnt[x] + cnt[x] - 1) * x;
-  --cnt[x];
-}
-long long ans[N];
+long long sum, ans[N];
 int32_t main() {
   int n, q; cin >> n >> q;
   for (int i = 1; i <= n; i++) cin >> a[i];

@@ -1,53 +1,66 @@
-set<int>graph[N];
-int par[N];
-int sz[N];
-int ans[N];
-int nn = 0;
+const int N = 200005, LOGN = 19, log_N = 1e9;
+vector<int>graph[N];
+int par[N], sz[N], ans[N];
+int cd_lvl[N], dist_to_anc[N][log_N];
+bool removed[N];
 void dfs_sz(int x, int p) {
   sz[x] = 1;
-  nn++;
-  for (auto u : graph[x]) {
-    if (u != p) {
+  for (int u : graph[x]) {
+    if (u != p && !removed[u]) {
       dfs_sz(u, x);
       sz[x] += sz[u];
     }
   }
 }
-int dfs_centroid(int x, int p) {
-  for (auto u : graph[x]) {
-    if (u != p && sz[u] > nn / 2) {
-      return dfs_centroid(u, x);
+int dfs_centroid(int x, int p, int comp_sz) {
+  for (int u : graph[x]) {
+    if (u != p && !removed[u] && sz[u] > comp_sz / 2) {
+      return dfs_centroid(u, x, comp_sz);
     }
   }
   return x;
 }
-void decompose(int x, int p) {
-  nn = 0;
-  dfs_sz(x, x);
-  int centroid = dfs_centroid(x, x);
-  if (p == -1) {p = centroid;}
-  par[centroid] = p;
-  for (auto u : graph[centroid]) {
-    graph[u].erase(centroid);
-    decompose(u, centroid);
+void dfs_dist(int x, int p, int d, int lvl) {
+  dist_to_anc[x][lvl] = d;
+  for (int u : graph[x]) {
+    if (u != p && !removed[u]) {
+      dfs_dist(u, x, d + 1, lvl);
+    }
   }
-  graph[centroid].clear();
+}
+void decompose(int x, int p = -1, int lvl = 0) {
+  dfs_sz(x, -1);
+  int centroid = dfs_centroid(x, -1, sz[x]);
+  removed[centroid] = true;
+  cd_lvl[centroid] = lvl;
+  par[centroid] = (p == -1) ? centroid : p;
+
+  dfs_dist(centroid, -1, 0, lvl);
+  for (int u : graph[centroid]) {
+    if (!removed[u]) {
+      decompose(u, centroid, lvl + 1);
+    }
+  }
 }
 int query(int node) {
   int x = node;
-  int res = LLMax;
-  while (1) {
-    res = min(res, find_dis(node, x) + ans[x]);
+  int lvl = cd_lvl[node];
+  int res = INF;
+  while (true) {
+    res = min(res, dist_to_anc[node][lvl] + ans[x]);
     if (x == par[x]) {break;}
     x = par[x];
+    lvl--;
   }
   return res;
 }
 void update(int node) {
   int x = node;
-  while (1) {
-    ans[x] = min(ans[x], find_dis(node, x));
+  int lvl = cd_lvl[node];
+  while (true) {
+    ans[x] = min(ans[x], dist_to_anc[node][lvl]);
     if (x == par[x]) {break;}
     x = par[x];
+    lvl--;
   }
 }

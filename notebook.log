@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex 2026.5.15)  10 JUL 2026 19:32
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex 2026.5.15)  2 DEC 2026 18:54
 entering extended mode
  \write18 enabled.
  %&-line parsing enabled.
@@ -629,24 +629,24 @@ LaTeX Warning: Unused global option(s):
 (./notebook.aux)
 \openout1 = `notebook.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 80.
-LaTeX Font Info:    ... okay on input line 80.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 80.
-LaTeX Font Info:    ... okay on input line 80.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 80.
-LaTeX Font Info:    ... okay on input line 80.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 80.
-LaTeX Font Info:    ... okay on input line 80.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 80.
-LaTeX Font Info:    ... okay on input line 80.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 80.
-LaTeX Font Info:    ... okay on input line 80.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 80.
-LaTeX Font Info:    ... okay on input line 80.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 80.
-LaTeX Font Info:    ... okay on input line 80.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 80.
-LaTeX Font Info:    ... okay on input line 80.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -682,7 +682,7 @@ LaTeX Font Info:    ... okay on input line 80.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Package hyperref Info: Link coloring OFF on input line 80.
+Package hyperref Info: Link coloring OFF on input line 72.
 (./notebook.out) (./notebook.out)
 \@outlinefile=\write4
 \openout4 = `notebook.out'.
@@ -715,8 +715,10 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
+Package hyperref Info: Option `pageanchor' set `false' on input line 75.
+
 (./cover.tex
-<images/aiub-logo.png, id=534, 876.27374pt x 869.2475pt>
+<images/aiub-logo.png, id=482, 876.27374pt x 869.2475pt>
 File: images/aiub-logo.png Graphic file (type png)
 <use images/aiub-logo.png>
 Package pdftex.def Info: images/aiub-logo.png  used on input line 5.
@@ -742,8 +744,9 @@ LaTeX Font Warning: Font shape `OT1/cmr/bx/n' in size <40> not available
 
 [1
 
-{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map} <./images/aiub-logo.png>]) 
-(./notebook.toc
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map} <./images/aiub-logo.png>])
+Package hyperref Info: Option `pageanchor' set `true' on input line 80.
+ (./notebook.toc
 LaTeX Font Info:    Trying to load font information for U+msa on input line 1.
  (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
@@ -752,24 +755,19 @@ LaTeX Font Info:    Trying to load font information for U+msb on input line 1.
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-)
-Underfull \hbox (badness 5711) in paragraph at lines 44--44
- [][] [][]\OT1/cmr/m/n/9 [Trick] His-toric In-for-ma-tion - 
- []
-
-)
+))
 \tf@toc=\write5
 \openout5 = `notebook.toc'.
 
- (./contents.tex
+ [0] (./contents.tex
 \pydata@fh@_FB5D1B4A2312E239652B13A24ED9A74F.data.minted=\write6
 \openout6 = `_FB5D1B4A2312E239652B13A24ED9A74F.data.minted'.
 
-runsystem(latexminted config  --timestamp 20260710193251 FB5D1B4A2312E239652B13
+runsystem(latexminted config  --timestamp 20261202185407 FB5D1B4A2312E239652B13
 A24ED9A74F)...executed.
 
- (./_FB5D1B4A2312E239652B13A24ED9A74F.config.minted)
-runsystem(latexminted cleanconfig  --timestamp 20260710193251 FB5D1B4A2312E2396
+(./_FB5D1B4A2312E239652B13A24ED9A74F.config.minted)
+runsystem(latexminted cleanconfig  --timestamp 20261202185407 FB5D1B4A2312E2396
 52B13A24ED9A74F)...executed.
 
 
@@ -788,13 +786,7 @@ LaTeX Font Info:    Font shape `OT1/cmtt/bx/n' in size <8> not available
 (./_minted/3D6A61AC0256DF73E0B5585259F43AB5.highlight.minted)
 (./_minted/AFDAC40A17693AC7073287FFBFE548CA.highlight.minted)
 (./_minted/2061D28FFA80BF47A20926AFD260A0F9.highlight.minted)
-(./_minted/F3D14B8770AD988719A861D39B45C31E.highlight.minted
-pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
-been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.9 ...ck}\PYG{p}{(}\PYG{n}{i}\PYG{p}{)}\PYG{p}{;}
-                                                   [1])
+(./_minted/F3D14B8770AD988719A861D39B45C31E.highlight.minted)
 (./_minted/29AA5E29CBF520B480AA2878C457F9F9.highlight.minted)
 (./_minted/3161CACD726CFCBD24559F81C3F140BE.highlight.minted)
 (./_minted/3C5A95C11A4D107E87AE6850D1209505.highlight.minted)
@@ -802,75 +794,78 @@ l.9 ...ck}\PYG{p}{(}\PYG{n}{i}\PYG{p}{)}\PYG{p}{;}
 (./_minted/853A25778414B1EB31E6EC7B9DC6AAC3.highlight.minted)
 (./_minted/2AFC49D59227D82FB80CE47F2012C802.highlight.minted)
 (./_minted/96234BB8C79E310651223A43C9B801A5.highlight.minted)
-(./_minted/C1B2AC2A82E89AEBAC6013768AC8FD29.highlight.minted [2{/usr/share/texm
+(./_minted/C1B2AC2A82E89AEBAC6013768AC8FD29.highlight.minted [1{/usr/share/texm
 f/fonts/enc/dvips/cm-super/cm-super-ts1.enc}])
 (./_minted/48C8CA9DA29973123B796CB4A73B6C28.highlight.minted)
 (./_minted/3482583F4A37B144E7CFFC5125980488.highlight.minted)
 (./_minted/7C40588A50234BE4CFD235CEA1F0B9AB.highlight.minted)
 (./_minted/84E37561D9A6B676F965E43254D5D02E.highlight.minted)
+(./_minted/41606226BB0D7D0A35F097399E97298E.highlight.minted)
+(./_minted/17B91D93130197F1461BD0CC34050A03.highlight.minted [2])
 (./_minted/9F45B43DE5A9C0B4C32383FCB9E289B1.highlight.minted)
 (./_minted/28C697D118E943F57BF339892765C325.highlight.minted)
 (./_minted/F60ED71F202CE9F7496AA14467A42DE6.highlight.minted)
 (./_minted/BAA9BED63F68F50FCDB164EB8DAE7C17.highlight.minted)
-(./_minted/395F65D853259E5A49F57D1FC1B4C505.highlight.minted)
+(./_minted/2142958E13222E5E0E49C187AE01F239.highlight.minted)
 (./_minted/7D9CA8DA22502671F2E3F271894F4FEC.highlight.minted)
 (./_minted/1DC765BFF1548AAE4CBB8FCE76C27D8E.highlight.minted)
 (./_minted/3B11F60891C5744D9ABEBAE53A860226.highlight.minted)
-(./_minted/918F4B9293F9DABBE0B404AE74E21F2E.highlight.minted) [3]
-Overfull \hbox (3.96631pt too wide) in paragraph at lines 235--237
+(./_minted/918F4B9293F9DABBE0B404AE74E21F2E.highlight.minted)
+Overfull \hbox (3.96631pt too wide) in paragraph at lines 241--243
 []\OT1/cmr/m/n/8 Sum of Sub-set ANDs | $[][] [] \OML/cmm/m/it/8 :$ 
  []
 
 (./_minted/796DBF1CA510C91966B7AE145DEB8962.highlight.minted)
-<images/expected_value_1.png, id=717, 638.385pt x 219.82124pt>
+<images/expected_value_1.png, id=644, 638.385pt x 219.82124pt>
 File: images/expected_value_1.png Graphic file (type png)
 <use images/expected_value_1.png>
-Package pdftex.def Info: images/expected_value_1.png  used on input line 271.
+Package pdftex.def Info: images/expected_value_1.png  used on input line 277.
 (pdftex.def)             Requested size: 170.87584pt x 58.83932pt.
 
-Underfull \hbox (badness 10000) in paragraph at lines 270--272
+Underfull \hbox (badness 10000) in paragraph at lines 276--278
 []\OT1/cmr/m/n/8 To get two con-sec-u-tive heads, what
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 270--272
+Underfull \hbox (badness 10000) in paragraph at lines 276--278
 \OT1/cmr/m/n/8 is the ex-pected num-ber of tosses?
  []
 
-(./_minted/02AB4128EBC6DE4FA296FCBF0966168A.highlight.minted)
+[3] (./_minted/02AB4128EBC6DE4FA296FCBF0966168A.highlight.minted)
 (./_minted/21A53E44B801251435AEC5F4701B2A1C.highlight.minted)
 (./_minted/2D65EC45EC0B4387C92636ED8233B358.highlight.minted)
 (./_minted/C8CAE69DEB4ECA374A3232B8B08A67F3.highlight.minted)
 (./_minted/064EFEB096D7FB90C5B31E7C80C8B70F.highlight.minted)
-(./_minted/9E384CBD5590BC9491DD99102B71C356.highlight.minted [4 <./images/expec
-ted_value_1.png>]) (./_minted/C7D61ED5500FD2ACD0D86E3766F4E222.highlight.minted
-) (./_minted/15986211F5C22EE4B55A04334A93D381.highlight.minted)
-(./_minted/D1E54EA6468A079C76188A3D357BBEF2.highlight.minted)
-(./_minted/EC46E34A6CCD3C10314BF16C6C4B2D1E.highlight.minted)
-(./_minted/911A2ADE70FE47CBCAC56FD97369E478.highlight.minted [5])
-(./_minted/20C4DD69E62EBBE9388FCF65559A7BEB.highlight.minted)
+(./_minted/9E384CBD5590BC9491DD99102B71C356.highlight.minted)
+(./_minted/C7D61ED5500FD2ACD0D86E3766F4E222.highlight.minted)
+(./_minted/15986211F5C22EE4B55A04334A93D381.highlight.minted [4 <./images/expec
+ted_value_1.png>]) (./_minted/D1E54EA6468A079C76188A3D357BBEF2.highlight.minted
+) (./_minted/EC46E34A6CCD3C10314BF16C6C4B2D1E.highlight.minted)
+(./_minted/911A2ADE70FE47CBCAC56FD97369E478.highlight.minted)
+(./_minted/20C4DD69E62EBBE9388FCF65559A7BEB.highlight.minted [5])
 (./_minted/2F1BC42A8C4540870188AC3BBB2E91FC.highlight.minted)
 (./_minted/6EA45AE7B3AF9BD8D0F2A0B5A44DE8B3.highlight.minted)
 (./_minted/65958146B342EDB76220DAD641DBA790.highlight.minted)
-(./_minted/EEECAEBE8601545F8D62CD0553123833.highlight.minted [6])
-(./_minted/7772DC51703DEA12A7F99C2F9287E4B3.highlight.minted)
-(./_minted/B5857FC5D82D4A7D22579693BCDAF40B.highlight.minted)
-(./_minted/83D0C26B25EA9E2F9CD526A66C61041D.highlight.minted [7])
-(./_minted/826F704DA2035E3533923FA810259E5D.highlight.minted)
-(./_minted/907A68687FD63FDCE1609B68065D7493.highlight.minted)
-(./_minted/9E67913AEC1E88A48D214E8666FBA439.highlight.minted [8])
-(./_minted/55AB449C1310B9100D8B0A5E3865E9D6.highlight.minted)
-(./_minted/3DB29484BEB03DAEBB009CDCD9E5FE4D.highlight.minted)
+(./_minted/EEECAEBE8601545F8D62CD0553123833.highlight.minted)
+(./_minted/0FDAE0560B0F880BD68FC726D4712D5D.highlight.minted)
+(./_minted/E02D9C5ADB166DF73B135D00B1DADF07.highlight.minted [6])
+(./_minted/0FB4E307EB9FFBC97AEC16B15E9ECB43.highlight.minted)
+(./_minted/826F704DA2035E3533923FA810259E5D.highlight.minted [7])
+(./_minted/D7380316CCBE21FD96DE02C0512E37AD.highlight.minted)
+(./_minted/9E67913AEC1E88A48D214E8666FBA439.highlight.minted)
+(./_minted/4C984DCDE6113CAD853ACD55C3097FDB.highlight.minted [8])
+(./_minted/A1730D893BAFE962EA06589DB869607E.highlight.minted)
 (./_minted/0CEE621AACA47A09391FB5B892E4A6D7.highlight.minted)
 (./_minted/21BA4DF529F841FDDE4AFBBAB41AEAF1.highlight.minted)
-(./_minted/E0D007147D0A713842BE4F509EBA5797.highlight.minted [9])
-(./_minted/C42B1019A9E8EF0AEAD2F214E45E39B2.highlight.minted)
+(./_minted/E0D007147D0A713842BE4F509EBA5797.highlight.minted)
+(./_minted/C42B1019A9E8EF0AEAD2F214E45E39B2.highlight.minted [9])
 (./_minted/7AC87AB7CEFDE499AA651C85D19D0AA7.highlight.minted)
 (./_minted/03014D482FFD5E522F059EE51B3E4188.highlight.minted)
-(./_minted/F057F73FB0F36C6600B74E4FE180347A.highlight.minted [10])
-(./_minted/E72BE731524C455515D745DFCE5B1199.highlight.minted)
+(./_minted/F057F73FB0F36C6600B74E4FE180347A.highlight.minted)
+(./_minted/E72BE731524C455515D745DFCE5B1199.highlight.minted [10])
 (./_minted/084DF9930DCF546BEA5539B0856ECF23.highlight.minted)
-(./_minted/9290BF891EB4163EFFC8BEC50715D6D9.highlight.minted)
+(./_minted/01876049B8754DD4D83B1642192779E9.highlight.minted)
+(./_minted/388B2B847B3EC305D381333C905E8B45.highlight.minted)
 (./_minted/66A825C765FBC7A26961A98F8D7D693D.highlight.minted)
 (./_minted/9B7D17330271D9EBF3CDE1E1666E6AEE.highlight.minted [11])
 (./_minted/9AB63C83A75C7210D6F95BBF56477FC6.highlight.minted)
@@ -892,7 +887,7 @@ ted_value_1.png>]) (./_minted/C7D61ED5500FD2ACD0D86E3766F4E222.highlight.minted
 (./_minted/5B3E9425699F47540174A10DD8383B0E.highlight.minted)
 (./_minted/C719B833C98F9E1361B02C9801986DEC.highlight.minted)
 (./_minted/8F0A2701CC75F4F8028887B4B28DEAED.highlight.minted [15])
-Underfull \hbox (badness 10000) in paragraph at lines 524--525
+Underfull \hbox (badness 10000) in paragraph at lines 533--534
 
  []
 
@@ -900,160 +895,31 @@ Underfull \hbox (badness 10000) in paragraph at lines 524--525
 (./_minted/FDBD7C70D25D68815835C92A031AB54A.highlight.minted)
 (./_minted/DDF1B4B60AAFEAE07DD67A8AC80AEACF.highlight.minted [16])
 (./_minted/F3424EAD57075C291283CA6C13986EE2.highlight.minted)
-<images/grundy_tree.png, id=775, 675.52374pt x 430.60875pt>
+<images/grundy_tree.png, id=707, 675.52374pt x 430.60875pt>
 File: images/grundy_tree.png Graphic file (type png)
 <use images/grundy_tree.png>
-Package pdftex.def Info: images/grundy_tree.png  used on input line 561.
+Package pdftex.def Info: images/grundy_tree.png  used on input line 570.
 (pdftex.def)             Requested size: 94.93167pt x 60.50821pt.
 
-(./_minted/41EC1FE9ACA42F0CFD90224C2455238A.highlight.minted [17 <./images/grun
-dy_tree.png>]) (./_minted/FAA5EC8EBB0E06867D4B85FB3663BA02.highlight.minted)
-(./_minted/EBEFAE5B5D21F142AAC174694FE9530C.highlight.minted [18])
+(./_minted/CCD1D77E9C149221B2FB5BDE8F1DF28D.highlight.minted [17 <./images/grun
+dy_tree.png>]) (./_minted/A23CFB6E03EEEAD2F2B96EFD67C4FAF4.highlight.minted)
+(./_minted/FAA5EC8EBB0E06867D4B85FB3663BA02.highlight.minted [18])
+(./_minted/4107B904FEA2ECE508D02A7DF27DD8E2.highlight.minted)
 (./_minted/1AF4F5CBF6608E7952748E5D7CB66454.highlight.minted)
 (./_minted/3E2395A83316D026BD823D87876D669A.highlight.minted)
-(./_minted/2159D52AF3FCCCFF6F44109455CC8CFE.highlight.minted)
-(./_minted/DFD23EB0B83C534E9AD75F5D47E5EA39.highlight.minted [19])
+(./_minted/2159D52AF3FCCCFF6F44109455CC8CFE.highlight.minted [19])
+(./_minted/DFD23EB0B83C534E9AD75F5D47E5EA39.highlight.minted)
 (./_minted/1CA3837CF0445177C5C0D10C8BBF7C51.highlight.minted)
-(./_minted/A3469E23D8D460A0B013C30B07DAA6C5.highlight.minted)
+(./_minted/4127E2E339F16681A38CC4C63B5F59D6.highlight.minted)
 (./_minted/B24730CB8266BE0415B68D7DC82D5008.highlight.minted)
 (./_minted/AF742A5DB05DD6BDAD89BC833DCB61A7.highlight.minted)
-(./_minted/09FC9642BC4271BE485DD2BF08653A27.highlight.minted)
-(./_minted/BA377F3C2F39A078ABFB3E3E62C62597.highlight.minted)
-(./_minted/18E9B1FBBE40F93AAFB4493F203A0CBB.highlight.minted)
-(./_minted/3C4642DA8CE183F71B8CFC1049F6C130.highlight.minted)
+(./_minted/92D0DE722DC092C42E25AF4BA91542DD.highlight.minted)
+(./_minted/59D3A40A0BA38892D790AEDB1839EACC.highlight.minted)
 (./_minted/A167E8D69C7F5E2E208F26F8A47691F8.highlight.minted)
 (./_minted/078F400CFECF53A57E171CAAD6CEBAEB.highlight.minted)
-(./_minted/C6CEA59B4F7061B3684F462D673D75B7.highlight.minted)
-(./_minted/901DAF9A709105ADABF3BE293610E313.highlight.minted)
-(./_minted/D6CAD65E5C4065DE3E8B68D8534D60A1.highlight.minted)
-(./_minted/8FB766311B491ABEBB682936891A7735.highlight.minted [20])
-(./_minted/CF250AD06773E52E5AB309FAA294F847.highlight.minted)
-(./_minted/1912BCA4331C517149B7E4168784FFE7.highlight.minted)
-(./_minted/AD85B18F40C56D07EBE75C33E144423D.highlight.minted)
-(./_minted/6E2ABD312BE4C6AB2928AF206130D1D1.highlight.minted)) [21]
-(./Geometry/main.tex
-<Geometry/Picture9.png, id=798, 71.51718pt x 53.44969pt>
-File: Geometry/Picture9.png Graphic file (type png)
-<use Geometry/Picture9.png>
-Package pdftex.def Info: Geometry/Picture9.png  used on input line 277.
-(pdftex.def)             Requested size: 119.47035pt x 56.90512pt.
-<Geometry/Picture1.png, id=799, 41.4047pt x 38.39343pt>
-File: Geometry/Picture1.png Graphic file (type png)
-<use Geometry/Picture1.png>
-Package pdftex.def Info: Geometry/Picture1.png  used on input line 319.
-(pdftex.def)             Requested size: 39.82384pt x 56.90924pt.
-<Geometry/Picture2.png, id=800, 51.19125pt x 36.88782pt>
-File: Geometry/Picture2.png Graphic file (type png)
-<use Geometry/Picture2.png>
-Package pdftex.def Info: Geometry/Picture2.png  used on input line 331.
-(pdftex.def)             Requested size: 39.82433pt x 56.90701pt.
-<Geometry/Picture3.png, id=801, 79.79813pt x 68.50594pt>
-File: Geometry/Picture3.png Graphic file (type png)
-<use Geometry/Picture3.png>
-Package pdftex.def Info: Geometry/Picture3.png  used on input line 352.
-(pdftex.def)             Requested size: 119.46916pt x 56.90695pt.
-<Geometry/Picture4.png, id=802, 301.125pt x 276.03125pt>
-File: Geometry/Picture4.png Graphic file (type png)
-<use Geometry/Picture4.png>
-Package pdftex.def Info: Geometry/Picture4.png  used on input line 369.
-(pdftex.def)             Requested size: 119.46916pt x 56.90265pt.
-<Geometry/Picture5.png, id=803, 723.70375pt x 474.77374pt>
-File: Geometry/Picture5.png Graphic file (type png)
-<use Geometry/Picture5.png>
-Package pdftex.def Info: Geometry/Picture5.png  used on input line 376.
-(pdftex.def)             Requested size: 119.46118pt x 56.90518pt.
- [22 <./Geometry/Picture9.png> <./Geometry/Picture1.png> <./Geometry/Picture2.p
-ng> <./Geometry/Picture3.png>]
-<Geometry/Picture6.png, id=828, 502.2765pt x 320.1561pt>
-File: Geometry/Picture6.png Graphic file (type png)
-<use Geometry/Picture6.png>
-Package pdftex.def Info: Geometry/Picture6.png  used on input line 383.
-(pdftex.def)             Requested size: 119.46819pt x 56.90259pt.
-<Geometry/Picture7.png, id=829, 50.43843pt x 39.14626pt>
-File: Geometry/Picture7.png Graphic file (type png)
-<use Geometry/Picture7.png>
-Package pdftex.def Info: Geometry/Picture7.png  used on input line 393.
-(pdftex.def)             Requested size: 119.47pt x 56.90753pt.
-<Geometry/Picture8.png, id=830, 57.96657pt x 42.1575pt>
-File: Geometry/Picture8.png Graphic file (type png)
-<use Geometry/Picture8.png>
-Package pdftex.def Info: Geometry/Picture8.png  used on input line 401.
-(pdftex.def)             Requested size: 119.47966pt x 56.90692pt.
-<Geometry/Picture10.png, id=831, 85.41pt x 53.5455pt>
-File: Geometry/Picture10.png Graphic file (type png)
-<use Geometry/Picture10.png>
-Package pdftex.def Info: Geometry/Picture10.png  used on input line 423.
-(pdftex.def)             Requested size: 119.47281pt x 56.90747pt.
-<Geometry/Picture11.png, id=832, 57.4875pt x 56.502pt>
-File: Geometry/Picture11.png Graphic file (type png)
-<use Geometry/Picture11.png>
-Package pdftex.def Info: Geometry/Picture11.png  used on input line 458.
-(pdftex.def)             Requested size: 119.47467pt x 56.90706pt.
-<Geometry/Picture12.png, id=833, 351.3125pt x 239.89626pt>
-File: Geometry/Picture12.png Graphic file (type png)
-<use Geometry/Picture12.png>
-Package pdftex.def Info: Geometry/Picture12.png  used on input line 482.
-(pdftex.def)             Requested size: 114.0787pt x 56.90274pt.
-<Geometry/Picture13.png, id=834, 230.8625pt x 219.82124pt>
-File: Geometry/Picture13.png Graphic file (type png)
-<use Geometry/Picture13.png>
-Package pdftex.def Info: Geometry/Picture13.png  used on input line 487.
-(pdftex.def)             Requested size: 114.07825pt x 56.90396pt.
-<Geometry/Picture15.png, id=835, 139.27031pt x 82.05656pt>
-File: Geometry/Picture15.png Graphic file (type png)
-<use Geometry/Picture15.png>
-Package pdftex.def Info: Geometry/Picture15.png  used on input line 596.
-(pdftex.def)             Requested size: 119.47047pt x 113.81287pt.
- [23 <./Geometry/Picture4.png> <./Geometry/Picture5.png> <./Geometry/Picture6.p
-ng> <./Geometry/Picture7.png> <./Geometry/Picture8.png> <./Geometry/Picture10.p
-ng> <./Geometry/Picture11.png> <./Geometry/Picture12.png> <./Geometry/Picture13
-.png> <./Geometry/Picture15.png>]
-<Geometry/Picture16.png, id=855, 113.67468pt x 42.91031pt>
-File: Geometry/Picture16.png Graphic file (type png)
-<use Geometry/Picture16.png>
-Package pdftex.def Info: Geometry/Picture16.png  used on input line 618.
-(pdftex.def)             Requested size: 119.47119pt x 113.82108pt.
-<Geometry/Picture17.png, id=856, 124.21407pt x 51.19125pt>
-File: Geometry/Picture17.png Graphic file (type png)
-<use Geometry/Picture17.png>
-Package pdftex.def Info: Geometry/Picture17.png  used on input line 633.
-(pdftex.def)             Requested size: 119.46967pt x 113.81853pt.
-<Geometry/Picture18.png, id=857, 195.129pt x 140.9265pt>
-File: Geometry/Picture18.png Graphic file (type png)
-<use Geometry/Picture18.png>
-Package pdftex.def Info: Geometry/Picture18.png  used on input line 666.
-(pdftex.def)             Requested size: 119.46916pt x 113.81438pt.
-<Geometry/Picture19.png, id=858, 356.532pt x 112.62074pt>
-File: Geometry/Picture19.png Graphic file (type png)
-<use Geometry/Picture19.png>
-Package pdftex.def Info: Geometry/Picture19.png  used on input line 696.
-(pdftex.def)             Requested size: 119.46751pt x 113.81305pt.
-<Geometry/Picture20.png, id=859, 56.502pt x 51.246pt>
-File: Geometry/Picture20.png Graphic file (type png)
-<use Geometry/Picture20.png>
-Package pdftex.def Info: Geometry/Picture20.png  used on input line 732.
-(pdftex.def)             Requested size: 119.47243pt x 113.81905pt.
- [24 <./Geometry/Picture16.png> <./Geometry/Picture17.png> <./Geometry/Picture1
-8.png> <./Geometry/Picture19.png> <./Geometry/Picture20.png>]
-<images/shape-image-2.png, id=897, 341.47575pt x 436.029pt>
-File: images/shape-image-2.png Graphic file (type png)
-<use images/shape-image-2.png>
-Package pdftex.def Info: images/shape-image-2.png  used on input line 1018.
-(pdftex.def)             Requested size: 139.37799pt x 177.96799pt.
-<images/shape-image-3.png, id=898, 432.61626pt x 203.76125pt>
-File: images/shape-image-3.png Graphic file (type png)
-<use images/shape-image-3.png>
-Package pdftex.def Info: images/shape-image-3.png  used on input line 1019.
-(pdftex.def)             Requested size: 199.1123pt x 93.78105pt.
-
-(./_minted/A63DD8238E5B6E1AE5CCE1E11EAFAE81.highlight.minted
-LaTeX Font Info:    Font shape `OT1/cmtt/bx/n' in size <7> not available
-(Font)              Font shape `OT1/cmtt/m/n' tried instead on input line 4.
-)
-(./_minted/B66EDFBA533C6EAD321618988096928B.highlight.minted)
-(./_minted/021279C02EBEA9279CDE9912E3231BC2.highlight.minted)
-(./_minted/571DD94636F7C646AC65EED899547601.highlight.minted) [25 <./images/sha
-pe-image-2.png (PNG copy)> <./images/shape-image-3.png>]) (./notebook.aux)
+(./_minted/641AC1BD7CFA15945978EB5D05E02DE1.highlight.minted)
+(./_minted/D6CAD65E5C4065DE3E8B68D8534D60A1.highlight.minted)) [20]
+(./notebook.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
@@ -1064,52 +930,40 @@ LaTeX Font Warning: Size substitutions with differences
 (Font)              up to 15.12pt have occurred.
 
 Package rerunfilecheck Info: File `notebook.out' has not changed.
-(rerunfilecheck)             Checksum: 90D81DF100FC740D19916732B949DAFB;20991.
+(rerunfilecheck)             Checksum: 9462B562CDC3060A250E56C2EAD969FD;19204.
  ) 
 Here is how much of TeX's memory you used:
- 19454 strings out of 473197
- 385454 string characters out of 5718605
- 1279514 words of memory out of 5000000
- 41887 multiletter control sequences out of 15000+600000
- 571559 words of font info for 85 fonts, out of 8000000 for 9000
+ 19113 strings out of 473197
+ 376343 string characters out of 5718605
+ 1279717 words of memory out of 5000000
+ 41640 multiletter control sequences out of 15000+600000
+ 569928 words of font info for 79 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,16n,79p,1377b,1894s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,12n,79p,1161b,1827s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/shar
-e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx7.pfb></usr/share/texli
-ve/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx8.pfb></usr/share/texlive/texm
-f-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb></usr/share/texlive/texmf-dist/
-fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fonts/
-type1/public/amsfonts/cmextra/cmex7.pfb></usr/share/texlive/texmf-dist/fonts/ty
-pe1/public/amsfonts/cmextra/cmex8.pfb></usr/share/texlive/texmf-dist/fonts/type
-1/public/amsfonts/cm/cmitt10.pfb></usr/share/texlive/texmf-dist/fonts/type1/pub
-lic/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/am
-sfonts/cm/cmmi5.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/
-cm/cmmi6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi
-7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><
-/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/sh
-are/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/tex
-live/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/te
-xmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></usr/share/texlive/texmf-dist
-/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/texmf-dist/fonts/t
-ype1/public/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/pub
-lic/amsfonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsf
-onts/cm/cmr9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
-cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.
-pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></u
-sr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/shar
-e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texli
-ve/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/share/texlive/texm
-f-dist/fonts/type1/public/amsfonts/cm/cmtt8.pfb></usr/share/texlive/texmf-dist/
-fonts/type1/public/amsfonts/cm/cmtt9.pfb></usr/share/texlive/texmf-dist/fonts/t
-ype1/public/amsfonts/symbols/msam7.pfb></usr/share/texmf/fonts/type1/public/cm-
-super/sfit0900.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm0700.pfb><
-/usr/share/texmf/fonts/type1/public/cm-super/sfrm0800.pfb></usr/share/texmf/fon
-ts/type1/public/cm-super/sfrm1000.pfb>
-Output written on notebook.pdf (26 pages, 1257820 bytes).
+e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx8.pfb></usr/share/texli
+ve/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb></usr/share/texlive/texm
+f-dist/fonts/type1/public/amsfonts/cmextra/cmex8.pfb></usr/share/texlive/texmf-
+dist/fonts/type1/public/amsfonts/cm/cmitt10.pfb></usr/share/texlive/texmf-dist/
+fonts/type1/public/amsfonts/cm/cmmi5.pfb></usr/share/texlive/texmf-dist/fonts/t
+ype1/public/amsfonts/cm/cmmi6.pfb></usr/share/texlive/texmf-dist/fonts/type1/pu
+blic/amsfonts/cm/cmmi8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/am
+sfonts/cm/cmmi9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/
+cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr1
+2.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></
+usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/shar
+e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/texliv
+e/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/share/texlive/texmf-
+dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/typ
+e1/public/amsfonts/cm/cmsy9.pfb></usr/share/texlive/texmf-dist/fonts/type1/publ
+ic/amsfonts/cm/cmtt9.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfit0900
+.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm0800.pfb>
+Output written on notebook.pdf (22 pages, 795973 bytes).
 PDF statistics:
- 1103 PDF objects out of 1200 (max. 8388607)
- 950 compressed objects within 10 object streams
- 203 named destinations out of 1000 (max. 500000)
- 1177 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 851 PDF objects out of 1000 (max. 8388607)
+ 769 compressed objects within 8 object streams
+ 141 named destinations out of 1000 (max. 500000)
+ 968 words of extra memory for PDF output out of 10000 (max. 10000000)
 

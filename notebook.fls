@@ -222,6 +222,8 @@ INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm5.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmr8.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmr9.tfm
 OUTPUT notebook.toc
+INPUT ./contents.tex
+INPUT ./contents.tex
 INPUT contents.tex
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmbx9.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmbx7.tfm
@@ -322,9 +324,9 @@ INPUT ./code/03-Number Theory/12-Pollard Rho.cpp
 INPUT ./_minted/C1B2AC2A82E89AEBAC6013768AC8FD29.highlight.minted
 INPUT ./_minted/C1B2AC2A82E89AEBAC6013768AC8FD29.highlight.minted
 INPUT _minted/C1B2AC2A82E89AEBAC6013768AC8FD29.highlight.minted
+INPUT /usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-ts1.enc
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmitt10.tfm
 INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmti8.tfm
-INPUT /usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-ts1.enc
 INPUT ./code/03-Number Theory/13-[Problem] How Many Bases - UVa.cpp
 INPUT ./_minted/48C8CA9DA29973123B796CB4A73B6C28.highlight.minted
 INPUT ./_minted/48C8CA9DA29973123B796CB4A73B6C28.highlight.minted
@@ -341,6 +343,14 @@ INPUT ./code/03-Number Theory/17-Mobius Formulas.cpp
 INPUT ./_minted/84E37561D9A6B676F965E43254D5D02E.highlight.minted
 INPUT ./_minted/84E37561D9A6B676F965E43254D5D02E.highlight.minted
 INPUT _minted/84E37561D9A6B676F965E43254D5D02E.highlight.minted
+INPUT ./code/03-Number Theory/19-CRT.cpp
+INPUT ./_minted/41606226BB0D7D0A35F097399E97298E.highlight.minted
+INPUT ./_minted/41606226BB0D7D0A35F097399E97298E.highlight.minted
+INPUT _minted/41606226BB0D7D0A35F097399E97298E.highlight.minted
+INPUT ./code/03-Number Theory/20-Gauss Elim.cpp
+INPUT ./_minted/17B91D93130197F1461BD0CC34050A03.highlight.minted
+INPUT ./_minted/17B91D93130197F1461BD0CC34050A03.highlight.minted
+INPUT _minted/17B91D93130197F1461BD0CC34050A03.highlight.minted
 INPUT ./code/04-Combinatorics and Probability/01-Combinations.cpp
 INPUT ./_minted/9F45B43DE5A9C0B4C32383FCB9E289B1.highlight.minted
 INPUT ./_minted/9F45B43DE5A9C0B4C32383FCB9E289B1.highlight.minted
@@ -358,9 +368,9 @@ INPUT ./_minted/BAA9BED63F68F50FCDB164EB8DAE7C17.highlight.minted
 INPUT ./_minted/BAA9BED63F68F50FCDB164EB8DAE7C17.highlight.minted
 INPUT _minted/BAA9BED63F68F50FCDB164EB8DAE7C17.highlight.minted
 INPUT ./code/04-Combinatorics and Probability/05-Catalan Number.cpp
-INPUT ./_minted/395F65D853259E5A49F57D1FC1B4C505.highlight.minted
-INPUT ./_minted/395F65D853259E5A49F57D1FC1B4C505.highlight.minted
-INPUT _minted/395F65D853259E5A49F57D1FC1B4C505.highlight.minted
+INPUT ./_minted/2142958E13222E5E0E49C187AE01F239.highlight.minted
+INPUT ./_minted/2142958E13222E5E0E49C187AE01F239.highlight.minted
+INPUT _minted/2142958E13222E5E0E49C187AE01F239.highlight.minted
 INPUT ./code/04-Combinatorics and Probability/06-Derangement.cpp
 INPUT ./_minted/7D9CA8DA22502671F2E3F271894F4FEC.highlight.minted
 INPUT ./_minted/7D9CA8DA22502671F2E3F271894F4FEC.highlight.minted
@@ -451,37 +461,37 @@ INPUT ./_minted/EEECAEBE8601545F8D62CD0553123833.highlight.minted
 INPUT ./_minted/EEECAEBE8601545F8D62CD0553123833.highlight.minted
 INPUT _minted/EEECAEBE8601545F8D62CD0553123833.highlight.minted
 INPUT ./code/05-Data Structure/18-MOs Algorithm.cpp
-INPUT ./_minted/7772DC51703DEA12A7F99C2F9287E4B3.highlight.minted
-INPUT ./_minted/7772DC51703DEA12A7F99C2F9287E4B3.highlight.minted
-INPUT _minted/7772DC51703DEA12A7F99C2F9287E4B3.highlight.minted
+INPUT ./_minted/0FDAE0560B0F880BD68FC726D4712D5D.highlight.minted
+INPUT ./_minted/0FDAE0560B0F880BD68FC726D4712D5D.highlight.minted
+INPUT _minted/0FDAE0560B0F880BD68FC726D4712D5D.highlight.minted
 INPUT ./code/05-Data Structure/19-MOs with Updates.cpp
-INPUT ./_minted/B5857FC5D82D4A7D22579693BCDAF40B.highlight.minted
-INPUT ./_minted/B5857FC5D82D4A7D22579693BCDAF40B.highlight.minted
-INPUT _minted/B5857FC5D82D4A7D22579693BCDAF40B.highlight.minted
+INPUT ./_minted/E02D9C5ADB166DF73B135D00B1DADF07.highlight.minted
+INPUT ./_minted/E02D9C5ADB166DF73B135D00B1DADF07.highlight.minted
+INPUT _minted/E02D9C5ADB166DF73B135D00B1DADF07.highlight.minted
 INPUT ./code/05-Data Structure/20-Wavelet Tree.cpp
-INPUT ./_minted/83D0C26B25EA9E2F9CD526A66C61041D.highlight.minted
-INPUT ./_minted/83D0C26B25EA9E2F9CD526A66C61041D.highlight.minted
-INPUT _minted/83D0C26B25EA9E2F9CD526A66C61041D.highlight.minted
+INPUT ./_minted/0FB4E307EB9FFBC97AEC16B15E9ECB43.highlight.minted
+INPUT ./_minted/0FB4E307EB9FFBC97AEC16B15E9ECB43.highlight.minted
+INPUT _minted/0FB4E307EB9FFBC97AEC16B15E9ECB43.highlight.minted
 INPUT ./code/05-Data Structure/21-Persistent Segment Tree.cpp
 INPUT ./_minted/826F704DA2035E3533923FA810259E5D.highlight.minted
 INPUT ./_minted/826F704DA2035E3533923FA810259E5D.highlight.minted
 INPUT _minted/826F704DA2035E3533923FA810259E5D.highlight.minted
 INPUT ./code/05-Data Structure/24-Trie for bit.cpp
-INPUT ./_minted/907A68687FD63FDCE1609B68065D7493.highlight.minted
-INPUT ./_minted/907A68687FD63FDCE1609B68065D7493.highlight.minted
-INPUT _minted/907A68687FD63FDCE1609B68065D7493.highlight.minted
+INPUT ./_minted/D7380316CCBE21FD96DE02C0512E37AD.highlight.minted
+INPUT ./_minted/D7380316CCBE21FD96DE02C0512E37AD.highlight.minted
+INPUT _minted/D7380316CCBE21FD96DE02C0512E37AD.highlight.minted
 INPUT ./code/05-Data Structure/25-2D BIT.cpp
 INPUT ./_minted/9E67913AEC1E88A48D214E8666FBA439.highlight.minted
 INPUT ./_minted/9E67913AEC1E88A48D214E8666FBA439.highlight.minted
 INPUT _minted/9E67913AEC1E88A48D214E8666FBA439.highlight.minted
 INPUT ./code/05-Data Structure/27-Treap.cpp
-INPUT ./_minted/55AB449C1310B9100D8B0A5E3865E9D6.highlight.minted
-INPUT ./_minted/55AB449C1310B9100D8B0A5E3865E9D6.highlight.minted
-INPUT _minted/55AB449C1310B9100D8B0A5E3865E9D6.highlight.minted
+INPUT ./_minted/4C984DCDE6113CAD853ACD55C3097FDB.highlight.minted
+INPUT ./_minted/4C984DCDE6113CAD853ACD55C3097FDB.highlight.minted
+INPUT _minted/4C984DCDE6113CAD853ACD55C3097FDB.highlight.minted
 INPUT ./code/05-Data Structure/28-Centroid Decomposition.cpp
-INPUT ./_minted/3DB29484BEB03DAEBB009CDCD9E5FE4D.highlight.minted
-INPUT ./_minted/3DB29484BEB03DAEBB009CDCD9E5FE4D.highlight.minted
-INPUT _minted/3DB29484BEB03DAEBB009CDCD9E5FE4D.highlight.minted
+INPUT ./_minted/A1730D893BAFE962EA06589DB869607E.highlight.minted
+INPUT ./_minted/A1730D893BAFE962EA06589DB869607E.highlight.minted
+INPUT _minted/A1730D893BAFE962EA06589DB869607E.highlight.minted
 INPUT ./code/06-Dynamic Programming/01-Knapsack 2.cpp
 INPUT ./_minted/0CEE621AACA47A09391FB5B892E4A6D7.highlight.minted
 INPUT ./_minted/0CEE621AACA47A09391FB5B892E4A6D7.highlight.minted
@@ -520,9 +530,13 @@ INPUT ./_minted/084DF9930DCF546BEA5539B0856ECF23.highlight.minted
 INPUT ./_minted/084DF9930DCF546BEA5539B0856ECF23.highlight.minted
 INPUT _minted/084DF9930DCF546BEA5539B0856ECF23.highlight.minted
 INPUT ./code/06-Dynamic Programming/16-SOS DP.cpp
-INPUT ./_minted/9290BF891EB4163EFFC8BEC50715D6D9.highlight.minted
-INPUT ./_minted/9290BF891EB4163EFFC8BEC50715D6D9.highlight.minted
-INPUT _minted/9290BF891EB4163EFFC8BEC50715D6D9.highlight.minted
+INPUT ./_minted/01876049B8754DD4D83B1642192779E9.highlight.minted
+INPUT ./_minted/01876049B8754DD4D83B1642192779E9.highlight.minted
+INPUT _minted/01876049B8754DD4D83B1642192779E9.highlight.minted
+INPUT ./code/06-Dynamic Programming/17-Divide-and-Conquer-DP.cpp
+INPUT ./_minted/388B2B847B3EC305D381333C905E8B45.highlight.minted
+INPUT ./_minted/388B2B847B3EC305D381333C905E8B45.highlight.minted
+INPUT _minted/388B2B847B3EC305D381333C905E8B45.highlight.minted
 INPUT ./code/07-Graph Theory/01-Binary Lifting and LCA.cpp
 INPUT ./_minted/66A825C765FBC7A26961A98F8D7D693D.highlight.minted
 INPUT ./_minted/66A825C765FBC7A26961A98F8D7D693D.highlight.minted
@@ -628,18 +642,22 @@ INPUT ./images/grundy_tree.png
 INPUT ./images/grundy_tree.png
 INPUT ./images/grundy_tree.png
 INPUT ./images/grundy_tree.png
+INPUT ./code/09-Game Theory/02-Green-Hackenbush.cpp
+INPUT ./_minted/CCD1D77E9C149221B2FB5BDE8F1DF28D.highlight.minted
+INPUT ./_minted/CCD1D77E9C149221B2FB5BDE8F1DF28D.highlight.minted
+INPUT _minted/CCD1D77E9C149221B2FB5BDE8F1DF28D.highlight.minted
 INPUT ./code/10-Flow/02-Flow with L H bound.cpp
-INPUT ./_minted/41EC1FE9ACA42F0CFD90224C2455238A.highlight.minted
-INPUT ./_minted/41EC1FE9ACA42F0CFD90224C2455238A.highlight.minted
-INPUT _minted/41EC1FE9ACA42F0CFD90224C2455238A.highlight.minted
+INPUT ./_minted/A23CFB6E03EEEAD2F2B96EFD67C4FAF4.highlight.minted
+INPUT ./_minted/A23CFB6E03EEEAD2F2B96EFD67C4FAF4.highlight.minted
+INPUT _minted/A23CFB6E03EEEAD2F2B96EFD67C4FAF4.highlight.minted
 INPUT ./code/10-Flow/03-Hopcroft Karp.cpp
 INPUT ./_minted/FAA5EC8EBB0E06867D4B85FB3663BA02.highlight.minted
 INPUT ./_minted/FAA5EC8EBB0E06867D4B85FB3663BA02.highlight.minted
 INPUT _minted/FAA5EC8EBB0E06867D4B85FB3663BA02.highlight.minted
 INPUT ./code/10-Flow/05-Max-Flow.cpp
-INPUT ./_minted/EBEFAE5B5D21F142AAC174694FE9530C.highlight.minted
-INPUT ./_minted/EBEFAE5B5D21F142AAC174694FE9530C.highlight.minted
-INPUT _minted/EBEFAE5B5D21F142AAC174694FE9530C.highlight.minted
+INPUT ./_minted/4107B904FEA2ECE508D02A7DF27DD8E2.highlight.minted
+INPUT ./_minted/4107B904FEA2ECE508D02A7DF27DD8E2.highlight.minted
+INPUT _minted/4107B904FEA2ECE508D02A7DF27DD8E2.highlight.minted
 INPUT ./code/10-Flow/06-Max Flow with Min Cost.cpp
 INPUT ./_minted/1AF4F5CBF6608E7952748E5D7CB66454.highlight.minted
 INPUT ./_minted/1AF4F5CBF6608E7952748E5D7CB66454.highlight.minted
@@ -661,9 +679,9 @@ INPUT ./_minted/1CA3837CF0445177C5C0D10C8BBF7C51.highlight.minted
 INPUT ./_minted/1CA3837CF0445177C5C0D10C8BBF7C51.highlight.minted
 INPUT _minted/1CA3837CF0445177C5C0D10C8BBF7C51.highlight.minted
 INPUT ./code/11-Misc./07-Matrix Expo.cpp
-INPUT ./_minted/A3469E23D8D460A0B013C30B07DAA6C5.highlight.minted
-INPUT ./_minted/A3469E23D8D460A0B013C30B07DAA6C5.highlight.minted
-INPUT _minted/A3469E23D8D460A0B013C30B07DAA6C5.highlight.minted
+INPUT ./_minted/4127E2E339F16681A38CC4C63B5F59D6.highlight.minted
+INPUT ./_minted/4127E2E339F16681A38CC4C63B5F59D6.highlight.minted
+INPUT _minted/4127E2E339F16681A38CC4C63B5F59D6.highlight.minted
 INPUT ./code/11-Misc./08-2D Prefix Sum.cpp
 INPUT ./_minted/B24730CB8266BE0415B68D7DC82D5008.highlight.minted
 INPUT ./_minted/B24730CB8266BE0415B68D7DC82D5008.highlight.minted
@@ -672,22 +690,14 @@ INPUT ./code/11-Misc./09-2D Static Range Update.cpp
 INPUT ./_minted/AF742A5DB05DD6BDAD89BC833DCB61A7.highlight.minted
 INPUT ./_minted/AF742A5DB05DD6BDAD89BC833DCB61A7.highlight.minted
 INPUT _minted/AF742A5DB05DD6BDAD89BC833DCB61A7.highlight.minted
-INPUT ./code/11-Misc./10-CHECK SET CLR.cpp
-INPUT ./_minted/09FC9642BC4271BE485DD2BF08653A27.highlight.minted
-INPUT ./_minted/09FC9642BC4271BE485DD2BF08653A27.highlight.minted
-INPUT _minted/09FC9642BC4271BE485DD2BF08653A27.highlight.minted
-INPUT ./code/11-Misc./11-Graph Directions.cpp
-INPUT ./_minted/BA377F3C2F39A078ABFB3E3E62C62597.highlight.minted
-INPUT ./_minted/BA377F3C2F39A078ABFB3E3E62C62597.highlight.minted
-INPUT _minted/BA377F3C2F39A078ABFB3E3E62C62597.highlight.minted
 INPUT ./code/11-Misc./12-Custom Hash.cpp
-INPUT ./_minted/18E9B1FBBE40F93AAFB4493F203A0CBB.highlight.minted
-INPUT ./_minted/18E9B1FBBE40F93AAFB4493F203A0CBB.highlight.minted
-INPUT _minted/18E9B1FBBE40F93AAFB4493F203A0CBB.highlight.minted
+INPUT ./_minted/92D0DE722DC092C42E25AF4BA91542DD.highlight.minted
+INPUT ./_minted/92D0DE722DC092C42E25AF4BA91542DD.highlight.minted
+INPUT _minted/92D0DE722DC092C42E25AF4BA91542DD.highlight.minted
 INPUT ./code/11-Misc./13-Coordinate Compression.cpp
-INPUT ./_minted/3C4642DA8CE183F71B8CFC1049F6C130.highlight.minted
-INPUT ./_minted/3C4642DA8CE183F71B8CFC1049F6C130.highlight.minted
-INPUT _minted/3C4642DA8CE183F71B8CFC1049F6C130.highlight.minted
+INPUT ./_minted/59D3A40A0BA38892D790AEDB1839EACC.highlight.minted
+INPUT ./_minted/59D3A40A0BA38892D790AEDB1839EACC.highlight.minted
+INPUT _minted/59D3A40A0BA38892D790AEDB1839EACC.highlight.minted
 INPUT ./code/11-Misc./14-Submask Generator.cpp
 INPUT ./_minted/A167E8D69C7F5E2E208F26F8A47691F8.highlight.minted
 INPUT ./_minted/A167E8D69C7F5E2E208F26F8A47691F8.highlight.minted
@@ -696,197 +706,36 @@ INPUT ./code/11-Misc./15-Custom Comparators.cpp
 INPUT ./_minted/078F400CFECF53A57E171CAAD6CEBAEB.highlight.minted
 INPUT ./_minted/078F400CFECF53A57E171CAAD6CEBAEB.highlight.minted
 INPUT _minted/078F400CFECF53A57E171CAAD6CEBAEB.highlight.minted
-INPUT ./code/11-Misc./16-MOD Operations.cpp
-INPUT ./_minted/C6CEA59B4F7061B3684F462D673D75B7.highlight.minted
-INPUT ./_minted/C6CEA59B4F7061B3684F462D673D75B7.highlight.minted
-INPUT _minted/C6CEA59B4F7061B3684F462D673D75B7.highlight.minted
 INPUT ./code/11-Misc./17-Mex with Array Updates.cpp
-INPUT ./_minted/901DAF9A709105ADABF3BE293610E313.highlight.minted
-INPUT ./_minted/901DAF9A709105ADABF3BE293610E313.highlight.minted
-INPUT _minted/901DAF9A709105ADABF3BE293610E313.highlight.minted
+INPUT ./_minted/641AC1BD7CFA15945978EB5D05E02DE1.highlight.minted
+INPUT ./_minted/641AC1BD7CFA15945978EB5D05E02DE1.highlight.minted
+INPUT _minted/641AC1BD7CFA15945978EB5D05E02DE1.highlight.minted
 INPUT ./code/11-Misc./18-Check Eq AlphaQ.cpp
 INPUT ./_minted/D6CAD65E5C4065DE3E8B68D8534D60A1.highlight.minted
 INPUT ./_minted/D6CAD65E5C4065DE3E8B68D8534D60A1.highlight.minted
 INPUT _minted/D6CAD65E5C4065DE3E8B68D8534D60A1.highlight.minted
-INPUT ./code/12-Geometry/01-Convex Hull.cpp
-INPUT ./_minted/8FB766311B491ABEBB682936891A7735.highlight.minted
-INPUT ./_minted/8FB766311B491ABEBB682936891A7735.highlight.minted
-INPUT _minted/8FB766311B491ABEBB682936891A7735.highlight.minted
-INPUT ./code/12-Geometry/02-Area of 2 polygon intersection.cpp
-INPUT ./_minted/CF250AD06773E52E5AB309FAA294F847.highlight.minted
-INPUT ./_minted/CF250AD06773E52E5AB309FAA294F847.highlight.minted
-INPUT _minted/CF250AD06773E52E5AB309FAA294F847.highlight.minted
-INPUT ./code/12-Geometry/03-Point Segment Distance.cpp
-INPUT ./_minted/1912BCA4331C517149B7E4168784FFE7.highlight.minted
-INPUT ./_minted/1912BCA4331C517149B7E4168784FFE7.highlight.minted
-INPUT _minted/1912BCA4331C517149B7E4168784FFE7.highlight.minted
-INPUT ./code/12-Geometry/04-Three Point Circle.cpp
-INPUT ./_minted/AD85B18F40C56D07EBE75C33E144423D.highlight.minted
-INPUT ./_minted/AD85B18F40C56D07EBE75C33E144423D.highlight.minted
-INPUT _minted/AD85B18F40C56D07EBE75C33E144423D.highlight.minted
-INPUT ./code/12-Geometry/05-Circle Line Intersection.cpp
-INPUT ./_minted/6E2ABD312BE4C6AB2928AF206130D1D1.highlight.minted
-INPUT ./_minted/6E2ABD312BE4C6AB2928AF206130D1D1.highlight.minted
-INPUT _minted/6E2ABD312BE4C6AB2928AF206130D1D1.highlight.minted
-INPUT Geometry/main.tex
-INPUT /usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/tcrm1000.tfm
-INPUT /usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/tcrm0700.tfm
-INPUT ./Geometry/Picture9.png
-INPUT ./Geometry/Picture9.png
-INPUT ./Geometry/Picture9.png
-INPUT ./Geometry/Picture9.png
-INPUT ./Geometry/Picture9.png
-INPUT ./Geometry/Picture1.png
-INPUT ./Geometry/Picture1.png
-INPUT ./Geometry/Picture1.png
-INPUT ./Geometry/Picture1.png
-INPUT ./Geometry/Picture1.png
-INPUT ./Geometry/Picture2.png
-INPUT ./Geometry/Picture2.png
-INPUT ./Geometry/Picture2.png
-INPUT ./Geometry/Picture2.png
-INPUT ./Geometry/Picture2.png
-INPUT ./Geometry/Picture3.png
-INPUT ./Geometry/Picture3.png
-INPUT ./Geometry/Picture3.png
-INPUT ./Geometry/Picture3.png
-INPUT ./Geometry/Picture3.png
-INPUT ./Geometry/Picture4.png
-INPUT ./Geometry/Picture4.png
-INPUT ./Geometry/Picture4.png
-INPUT ./Geometry/Picture4.png
-INPUT ./Geometry/Picture4.png
-INPUT ./Geometry/Picture5.png
-INPUT ./Geometry/Picture5.png
-INPUT ./Geometry/Picture5.png
-INPUT ./Geometry/Picture5.png
-INPUT ./Geometry/Picture5.png
-INPUT ./Geometry/Picture6.png
-INPUT ./Geometry/Picture6.png
-INPUT ./Geometry/Picture6.png
-INPUT ./Geometry/Picture6.png
-INPUT ./Geometry/Picture6.png
-INPUT ./Geometry/Picture7.png
-INPUT ./Geometry/Picture7.png
-INPUT ./Geometry/Picture7.png
-INPUT ./Geometry/Picture7.png
-INPUT ./Geometry/Picture7.png
-INPUT ./Geometry/Picture8.png
-INPUT ./Geometry/Picture8.png
-INPUT ./Geometry/Picture8.png
-INPUT ./Geometry/Picture8.png
-INPUT ./Geometry/Picture8.png
-INPUT ./Geometry/Picture10.png
-INPUT ./Geometry/Picture10.png
-INPUT ./Geometry/Picture10.png
-INPUT ./Geometry/Picture10.png
-INPUT ./Geometry/Picture10.png
-INPUT ./Geometry/Picture11.png
-INPUT ./Geometry/Picture11.png
-INPUT ./Geometry/Picture11.png
-INPUT ./Geometry/Picture11.png
-INPUT ./Geometry/Picture11.png
-INPUT ./Geometry/Picture12.png
-INPUT ./Geometry/Picture12.png
-INPUT ./Geometry/Picture12.png
-INPUT ./Geometry/Picture12.png
-INPUT ./Geometry/Picture12.png
-INPUT ./Geometry/Picture13.png
-INPUT ./Geometry/Picture13.png
-INPUT ./Geometry/Picture13.png
-INPUT ./Geometry/Picture13.png
-INPUT ./Geometry/Picture13.png
-INPUT ./Geometry/Picture15.png
-INPUT ./Geometry/Picture15.png
-INPUT ./Geometry/Picture15.png
-INPUT ./Geometry/Picture15.png
-INPUT ./Geometry/Picture15.png
-INPUT ./Geometry/Picture16.png
-INPUT ./Geometry/Picture16.png
-INPUT ./Geometry/Picture16.png
-INPUT ./Geometry/Picture16.png
-INPUT ./Geometry/Picture16.png
-INPUT ./Geometry/Picture17.png
-INPUT ./Geometry/Picture17.png
-INPUT ./Geometry/Picture17.png
-INPUT ./Geometry/Picture17.png
-INPUT ./Geometry/Picture17.png
-INPUT ./Geometry/Picture18.png
-INPUT ./Geometry/Picture18.png
-INPUT ./Geometry/Picture18.png
-INPUT ./Geometry/Picture18.png
-INPUT ./Geometry/Picture18.png
-INPUT ./Geometry/Picture19.png
-INPUT ./Geometry/Picture19.png
-INPUT ./Geometry/Picture19.png
-INPUT ./Geometry/Picture19.png
-INPUT ./Geometry/Picture19.png
-INPUT ./Geometry/Picture20.png
-INPUT ./Geometry/Picture20.png
-INPUT ./Geometry/Picture20.png
-INPUT ./Geometry/Picture20.png
-INPUT ./Geometry/Picture20.png
-INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmbx5.tfm
-INPUT ./images/shape-image-2.png
-INPUT ./images/shape-image-2.png
-INPUT ./images/shape-image-2.png
-INPUT ./images/shape-image-2.png
-INPUT ./images/shape-image-2.png
-INPUT ./images/shape-image-3.png
-INPUT ./images/shape-image-3.png
-INPUT ./images/shape-image-3.png
-INPUT ./images/shape-image-3.png
-INPUT ./images/shape-image-3.png
-INPUT ./_minted/A63DD8238E5B6E1AE5CCE1E11EAFAE81.highlight.minted
-INPUT ./_minted/A63DD8238E5B6E1AE5CCE1E11EAFAE81.highlight.minted
-INPUT _minted/A63DD8238E5B6E1AE5CCE1E11EAFAE81.highlight.minted
-INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmtt8.tfm
-INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmitt10.tfm
-INPUT ./_minted/B66EDFBA533C6EAD321618988096928B.highlight.minted
-INPUT ./_minted/B66EDFBA533C6EAD321618988096928B.highlight.minted
-INPUT _minted/B66EDFBA533C6EAD321618988096928B.highlight.minted
-INPUT /usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmbx6.tfm
-INPUT ./_minted/021279C02EBEA9279CDE9912E3231BC2.highlight.minted
-INPUT ./_minted/021279C02EBEA9279CDE9912E3231BC2.highlight.minted
-INPUT _minted/021279C02EBEA9279CDE9912E3231BC2.highlight.minted
-INPUT ./_minted/571DD94636F7C646AC65EED899547601.highlight.minted
-INPUT ./_minted/571DD94636F7C646AC65EED899547601.highlight.minted
-INPUT _minted/571DD94636F7C646AC65EED899547601.highlight.minted
 INPUT notebook.aux
 INPUT ./notebook.out
 INPUT ./notebook.out
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb
-INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx7.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx8.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb
-INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb
-INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex7.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex8.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmitt10.pfb
-INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb
-INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb
-INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb
-INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb
-INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb
-INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb
-INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt8.pfb
 INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt9.pfb
-INPUT /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam7.pfb
 INPUT /usr/share/texmf/fonts/type1/public/cm-super/sfit0900.pfb
-INPUT /usr/share/texmf/fonts/type1/public/cm-super/sfrm0700.pfb
 INPUT /usr/share/texmf/fonts/type1/public/cm-super/sfrm0800.pfb
-INPUT /usr/share/texmf/fonts/type1/public/cm-super/sfrm1000.pfb

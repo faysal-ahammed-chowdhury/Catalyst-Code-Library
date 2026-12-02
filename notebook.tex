@@ -19,9 +19,7 @@
 \usepackage{cancel}  
 
 \usemintedstyle{default}
-% \setlist[itemize]{topsep=0pt, partopsep=0pt, parsep=0pt, itemsep=0pt, left=0pt}
 \setlist[itemize]{topsep=0pt, partopsep=0pt, itemsep=0pt, left=0pt}
-% \setlist[itemize]{itemsep=0pt,left=0pt}
 \setlength{\columnsep}{0.4cm}
 \setlength{\columnseprule}{0.1pt}
 \setlength{\parskip}{-4.5mm plus 0.5mm minus 0.5mm}
@@ -47,11 +45,6 @@
 \setminted{breaklines, breaksymbolleft=\space,
 breakafter={,+-*;>=}, breakbefore={</}, tabsize=2, obeytabs, mathescape, frame=topline, framesep=3pt, fontsize=\fontsize{9}{9}}
 
-% Title, author, date removed
-% \title{\vspace{-2.5ex}AIUB\_Catalyst Team Notebook}
-% \author{Kazi Shoaib Ahmed Saad,\\Faysal Ahammed Chowdhury,\\Md. Siyam Talukder}
-% \date{}
-
 \graphicspath{ {./images} }
 
 \def\Hrule{\vskip 3pt\hrule\vskip 3pt}
@@ -62,12 +55,11 @@ breakafter={,+-*;>=}, breakbefore={</}, tabsize=2, obeytabs, mathescape, frame=t
 % Header setup (will appear on top in landscape)
 % -----------------------------
 \pagestyle{fancy}
-\fancyhf{}  % clear all header/footer fields
-\fancyhead[L]{AIUB\_Catalyst}  % left
-\fancyhead[C]{American International University-Bangladesh}  % center
-\fancyhead[R]{\thepage}       % right
-\fancyfoot{}                   % empty footer
-% \renewcommand{\headrulewidth}{0.0pt}  % <-- removes the horizontal line
+\fancyhf{}
+\fancyhead[L]{AIUB\_Catalyst}
+\fancyhead[C]{American International University-Bangladesh}
+\fancyhead[R]{\thepage}
+\fancyfoot{}
 
 \fancypagestyle{plain}{
     \fancyhf{} 
@@ -79,19 +71,29 @@ breakafter={,+-*;>=}, breakbefore={</}, tabsize=2, obeytabs, mathescape, frame=t
 
 \begin{document}
 
-% Include cover page
+% 1. Cover page (excluded from page anchors so page 1 doesn't clash)
+\hypersetup{pageanchor=false}
 \input{cover.tex}
+\newpage
 
-\begin{multicols*}{4}
+% 2. Separate Table of Contents on Page 0
+\hypersetup{pageanchor=true}
+\pagenumbering{arabic}
+\setcounter{page}{0}
 
-% Adjust spacing since title removed
+\begin{multicols*}{3}
 \vspace{-2ex}
 \tableofcontents
- 
-\raggedbottom
-\input contents.tex
-
 \end{multicols*}
-\input Geometry/main.tex
+\newpage
+
+% 3. Main Notebook Content starting on Page 1
+\setcounter{page}{1}
+\begin{multicols*}{4}
+\raggedbottom
+\input{contents.tex}
+\end{multicols*}
+
+% \input{Geometry/main.tex}
 
 \end{document}

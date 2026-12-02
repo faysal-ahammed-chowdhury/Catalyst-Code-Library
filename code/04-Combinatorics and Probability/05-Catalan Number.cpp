@@ -8,7 +8,4 @@ void init(ll n) {
       catalan[i] += ( catalan[j] * catalan[i - j - 1] ) % MOD;
       if ( catalan[i] >= MOD ) {
         catalan[i] -= MOD;
-      }
-    }
-  }
-}
+      } } } }

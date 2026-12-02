@@ -1,125 +1,133 @@
-const int INF = 2000000000;
-struct Edge {
-  int from, to, cap, flow, index;
-  Edge(int from, int to, int cap, int flow, int index):
-    from(from), to(to), cap(cap), flow(flow), index(index) {}
-};
-struct Dinic {
-  int N;
-  vector<vector<Edge>>G;
-  vector<Edge*>dad;
-  vector<int>Q;
-  Dinic(int N) : N(N), G(N), dad(N), Q(N) {}
-  void AddEdge(int from, int to, int cap) {
-    G[from].emplace_back(from, to, cap, 0, G[to].size());
-    if (from == to) {G[from].back().index++;}
-    G[to].emplace_back(to, from, 0, 0, G[from].size() - 1);
+const int MAXN = 10055, MAXM = 1200005, INF = 1e9;
+int head[MAXN], edge_cnt;
+int to_node[MAXM], cap[MAXM], flow[MAXM], nxt[MAXM];
+int d[MAXN], ptr[MAXN];
+int q_bfs[MAXN];
+void init_graph(int nn) {
+  edge_cnt = 0;
+  for (int i = 0; i <= nn; i++) {
+    head[i] = -1;
   }
-  long long BlockingFlow(int s, int t) {
-    fill(dad.begin(), dad.end(), (Edge*) NULL);
-    dad[s] = &G[0][0] - 1;
-    int head = 0, tail = 0;
-    Q[tail++] = s;
-    while (head < tail) {
-      int x = Q[head++];
-      for (int i = 0; i < G[x].size(); i++) {
-        Edge &e = G[x][i];
-        if ((!dad[e.to]) && ((e.cap - e.flow) > 0)) {
-          dad[e.to] = &G[x][i];
-          Q[tail++] = e.to;
+}
+void addEdge(int u, int v, int c) {
+  to_node[edge_cnt] = v;
+  cap[edge_cnt] = c;
+  flow[edge_cnt] = 0;
+  nxt[edge_cnt] = head[u];
+  head[u] = edge_cnt++;
+  to_node[edge_cnt] = u;
+  cap[edge_cnt] = 0;
+  flow[edge_cnt] = 0;
+  nxt[edge_cnt] = head[v];
+  head[v] = edge_cnt++;
+}
+bool bfs(int s, int t, int nn) {
+  for (int i = 0; i <= nn; i++)d[i] = -1;
+  d[s] = 0;
+  int q_head = 0, q_tail = 0;
+  q_bfs[q_tail++] = s;
+  while (q_head < q_tail) {
+    int u = q_bfs[q_head++];
+    for (int e = head[u]; e != -1; e = nxt[e]) {
+      int v = to_node[e];
+      if (d[v] == -1 && cap[e] - flow[e] > 0) {
+        d[v] = d[u] + 1;
+        q_bfs[q_tail++] = v;
+      }
+    }
+  }
+  return d[t] != -1;
+}
+int dfs(int u, int t, int push) {
+  if (push == 0 || u == t)return push;
+  int pushed_out = 0;
+  for (int& e = ptr[u]; e != -1; e = nxt[e]) {
+    int v = to_node[e];
+    if (d[v] != d[u] + 1 || cap[e] - flow[e] == 0) continue;
+    int tr = dfs(v, t, min(push - pushed_out, cap[e] - flow[e]));
+    if (tr == 0) continue;
+    flow[e] += tr;
+    flow[e ^ 1] -= tr;
+    pushed_out += tr;
+    if (pushed_out == push)break;
+  }
+  return pushed_out;
+}
+int dinic(int s, int t, int nn) {
+  int max_flow = 0;
+  while (bfs(s, t, nn)) {
+    for (int i = 0; i <= nn; i++)ptr[i] = head[i];
+    while (int pushed = dfs(s, t, INF)) {
+      max_flow += pushed;
+    }
+  }
+  return max_flow;
+}
+bool augment_one(int s, int t, int nn) {
+  visit_id++;
+  int q_head = 0, q_tail = 0;
+  q_bfs[q_tail++] = s;
+  vis[s] = visit_id;
+  parE[s] = -2;
+  bool found = false;
+  while (q_head < q_tail) {
+    int u = q_bfs[q_head++];
+    for (int e = head[u]; e != -1; e = nxt[e]) {
+      int v = to_node[e];
+      if (vis[v] != visit_id && cap[e] - flow[e] > 0) {
+        vis[v] = visit_id;
+        parE[v] = e;
+        q_bfs[q_tail++] = v;
+        if (v == t) {
+          found = true;
+          break;
         }
       }
     }
-    if (!dad[t]) {return 0;}
-    long long totflow = 0;
-    for (int i = 0; i < G[t].size(); i++) {
-      Edge *start = &G[G[t][i].to][G[t][i].index];
-      int amt = INF;
-      for (Edge *e = start; amt && (e != dad[s]); e = dad[e->from]) {
-        if (!e) {amt = 0; break;}
-        amt = min(amt, e->cap - e->flow);
-      }
-      if (amt == 0) {continue;}
-      for (Edge *e = start; amt && (e != dad[s]); e = dad[e->from]) {
-        e->flow += amt;
-        G[e->to][e->index].flow -= amt;
-      }
-      totflow += amt;
-    }
-    return totflow;
+    if (found) break;
   }
-  long long GetMaxFlow(int s, int t) {
-    long long totflow = 0;
-    while (long long flow = BlockingFlow(s, t)) {
-      totflow += flow;
-    }
-    return totflow;
+  if (!found) return false;
+  int curr = t;
+  while (curr != s) {
+    int e = parE[curr];
+    flow[e] += 1;
+    flow[e ^ 1] -= 1;
+    curr = to_node[e ^ 1];
   }
-  bool augment_one(int s, int t) {
-    vector<int> parV(N, -1), parE(N, -1);
-    queue<int> q;
-    q.push(s);
-    parV[s] = s;
-    while (!q.empty() && parV[t] == -1) {
-      int u = q.front(); q.pop();
-      for (int i = 0; i < G[u].size(); i++) {
-        Edge &e = G[u][i];
-        if ((e.cap - e.flow) > 0 && parV[e.to] == -1) {
-          parV[e.to] = u;
-          parE[e.to] = i;
-          q.push(e.to);
-          if (e.to == t) break;
-        }
+  return true;
+}
+void print_edges(int nn) {
+  cout << "Edges (From -> To : Flow / Capacity)\n";
+  cout << "------------------------------------\n";
+  for (int u = 0; u <= nn; u++) {
+    for (int e = head[u]; e != -1; e = nxt[e]) {
+      if (e % 2 == 0) {
+        int v = to_node[e];
+        cout << u << " -> " << v << " : "
+             << flow[e] << " / " << cap[e] << "\n";
       }
-    }
-    if (parV[t] == -1) return false;
-    int v = t;
-    while (v != s) {
-      int u = parV[v];
-      int ei = parE[v];
-      Edge &e = G[u][ei];
-      e.flow += 1;
-      G[e.to][e.index].flow -= 1;
-      v = u;
-    }
-    return true;
-  }
-};
-void PrintGraph(const Dinic &dinic) {
-  for (int u = 0; u < dinic.N; ++u) {
-    for (const Edge &e : dinic.G[u]) {
-      cout << "From: " << e.from
-           << ", To: " << e.to
-           << ", Cap: " << e.cap
-           << ", Flow: " << e.flow
-           << ", ReverseIndex: " << e.index
-           << endl;
     }
   }
 }
-// Initialization : Dinic *mr_warlock=new Dinic(n+1);
-// Add Edge : mr_warlock->AddEdge(a,b,c);
-// Get Max Flow : mr_warlock->GetMaxFlow(s,t);
-// delete (mr_warlock);
-//or
-// Initialization : Dinic mr_warlock(n+1);
-// Add Edge : mr_warlock.AddEdge(a,b,c);
-// Get Max Flow : mr_warlock.GetMaxFlow(s,t);
-// delete: no need
-/*
-    --augment_one--
-    store edge id
-    e_id[i][j]=mr_warlock.G[i+1].size();
-    u->v
-    Edge &e = mr_warlock.G[u][e_id[i][j]];
-    Edge &rev = mr_warlock.G[v][e.index];
-    set :
-        e.cap=0;
-        rev.vap=0;
-    check if possible to switch
-    if not
-        e.cap = saved_cap;
-        e.flow = saved_flow;
-        rev.cap = saved_rcap;
-        rev.flow = saved_rflow;
-*/
+// clear + intitalize: init_graph(totalnode + 1);
+// Edge:               addEdge(source, z, food);
+// int ANS = dinic(source, sink, totalnode + 1);
+// if (flow[e] == 0) {
+//   cap[e] = 0;
+//   ans[i][j] = '0';
+// }
+// else {
+//   flow[e] = 0;
+//   flow[e ^ 1] = 0;
+//   cap[e] = 0;
+//   if (augment_one(i, m + j, T)) {
+//     ans[i][j] = '0';
+//   }
+//   else {
+//     flow[e] = 1;
+//     flow[e ^ 1] = -1;
+//     cap[e] = 1;
+//     cap[e ^ 1] = -1;
+//     ans[i][j] = '1';
+//   }
+// }

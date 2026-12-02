@@ -15,18 +15,8 @@ struct upd {
 } U[N];
 int a[N], cnt[N], f[N], ans[N], l, r, t;
 int sum = 0, now[N];
-inline void add(int x) {
-  int val = now[x];
-  if ( val % 3 != 0 ) val = 0;
-  if ( cnt[x] == 0 ) sum += val;
-  ++cnt[x];
-}
-inline void del(int x) {
-  int val = now[x];
-  if ( val % 3 != 0 ) val = 0;
-  --cnt[x];
-  if ( cnt[x] == 0 ) sum -= val;
-}
+inline void add(int x) {..}
+inline void del(int x) {..}
 inline void update(int pos, int x) {
   if (l <= pos && pos <= r) {
     add(x);
